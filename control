@@ -1,0 +1,9 @@
+Package: com.ipapplus.soumperf
+Name: SoumPerf
+Version: 1.0
+Architecture: iphoneos-arm
+Description: تحسين أداء تطبيق سوم وتقليل الحرارة واستهلاك الرام
+Maintainer: ipapplus
+Author: ipapplus
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
