@@ -14,6 +14,3 @@
 - جهد المعالج: +17%
 - ضغط الحرارة: +14%
 - تفريغ الرام عند ضغط الذاكرة: +7%
-
-## English
-Silent performance tweak for the Soum app. Reduces heat and RAM usage, no interface.
