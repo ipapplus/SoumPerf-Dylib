@@ -1,18 +1,19 @@
 # SoumPerf
 
-أداة صامتة لتحسين أداء تطبيق **سوم** (`com.soum.sa`) وتقليل الحرارة واستهلاك الرام بدون أي واجهة.
+أداة صامتة لتحسين أداء تطبيق سوم وتقليل الحرارة واستهلاك الرام، بدون أي واجهة.
 
-## نسب التحسن (قبل وبعد الحقن)
+## التحميل
+- [Rootful](../../releases/download/v1.0/com.ipapplus.soumperf_1.0_iphoneos-arm.deb)
+- [Rootless](../../releases/download/v1.0/com.ipapplus.soumperf_1.0_iphoneos-arm64.deb)
+- [Roothide](../../releases/download/v1.0/com.ipapplus.soumperf_1.0_iphoneos-arm64e.deb)
+- [dylib للحقن المباشر](../../releases/download/v1.0/SoumPerf.dylib)
 
-- تحسّن توفير الرام بعد التصفح: **+53%**
-- تحسّن تقليل تضخّم الرام أثناء التصفح: **+25%**
-- تحسّن جهد المعالج: **+17%**
-- تحسّن تخفيف ضغط الحرارة: **+14%**
-- تفريغ فوري للرام عند ضغط الذاكرة: **+7%**
+## نسب التحسن
+- توفير الرام بعد التصفح: +53%
+- تقليل تضخم الرام أثناء التصفح: +25%
+- جهد المعالج: +17%
+- ضغط الحرارة: +14%
+- تفريغ الرام عند ضغط الذاكرة: +7%
 
-## الصيغ المتوفرة في [Releases](../../releases)
-
-- **Rootful:** `iphoneos-arm` (`.deb`)
-- **Rootless:** `iphoneos-arm64` (`.deb`)
-- **Roothide:** `iphoneos-arm64e` (`.deb`)
-- **الحقن المباشر (Sideload):** `SoumPerf.dylib`
+## English
+Silent performance tweak for the Soum app. Reduces heat and RAM usage, no interface.
