@@ -1,6 +1,6 @@
 # SoumPerf
 
-تحسين أداء تطبيق سوم وتقليل الحرارة واستهلاك الرام
+تحسين أداء تطبيق [سوم](https://apps.apple.com/app/id1580930409) وتقليل الحرارة واستهلاك الرام
 
 ## التحميل
 - [Rootful](../../releases/download/v1.0/com.ipapplus.soumperf_1.0_iphoneos-arm.deb)
